@@ -262,25 +262,25 @@ class UIComponents:
                     help="Require ALL keywords to be present in article"
                 )
 
-                st.subheader("📰 News Sources")
+                # st.subheader("📰 News Sources")
 
-                if region == 'indian':
-                    st.caption(f"📊 {len([s for s in sources if 'india' in s.lower() or 'hindu' in s.lower() or 'times' in s.lower()])} Indian sources available")
-                elif region == 'international':
-                    st.caption(f"📊 {len([s for s in sources if s not in ['the-times-of-india', 'the-hindu']])} International sources available")
-                else:
-                    st.caption(f"📊 {len(sources)} total sources available")
+                # if region == 'indian':
+                #     st.caption(f"📊 {len([s for s in sources if 'india' in s.lower() or 'hindu' in s.lower() or 'times' in s.lower()])} Indian sources available")
+                # elif region == 'international':
+                #     st.caption(f"📊 {len([s for s in sources if s not in ['the-times-of-india', 'the-hindu']])} International sources available")
+                # else:
+                #     st.caption(f"📊 {len(sources)} total sources available")
 
-                selected_sources = st.multiselect(
-                    "Filter by sources (optional):",
-                    options=sources,
-                    help="Leave empty to search all sources"
-                )
+                # selected_sources = st.multiselect(
+                #     "Filter by sources (optional):",
+                #     options=sources,
+                #     help="Leave empty to search all sources"
+                # )
 
-                if selected_sources:
-                    st.success(f"✅ {len(selected_sources)} sources selected")
-                else:
-                    st.info("🌐 Searching all available sources")
+                # if selected_sources:
+                #     st.success(f"✅ {len(selected_sources)} sources selected")
+                # else:
+                #     st.info("🌐 Searching all available sources")
 
                 st.subheader("📅 Date Range")
                 col1, col2 = st.columns(2)
